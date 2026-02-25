@@ -1,0 +1,3569 @@
+Parameter Testing Results for EthanolConcentration - 20250310_092110
+================================================================================
+
+RESULTS (SORTED BY ACCURACY):
+--------------------------------------------------------------------------------
+Rank 1:
+  Accuracy:     0.3919
+  Parameter ID: ps4_str1_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 2:
+  Accuracy:     0.3795
+  Parameter ID: ps1_str1_blk1_ls63_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 3:
+  Accuracy:     0.3795
+  Parameter ID: ps1_str1_blk1_ls63_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 4:
+  Accuracy:     0.3795
+  Parameter ID: ps4_str4_blk1_ls21_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 5:
+  Accuracy:     0.3795
+  Parameter ID: ps4_str4_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 6:
+  Accuracy:     0.3795
+  Parameter ID: ps4_str1_blk1_ls31_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 7:
+  Accuracy:     0.3780
+  Parameter ID: ps4_str1_blk1_ls63_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 8:
+  Accuracy:     0.3780
+  Parameter ID: ps4_str2_blk1_ls21_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 9:
+  Accuracy:     0.3780
+  Parameter ID: ps4_str2_blk1_ls21_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 10:
+  Accuracy:     0.3780
+  Parameter ID: ps4_str2_blk1_ls31_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 11:
+  Accuracy:     0.3760
+  Parameter ID: ps4_str4_blk1_ls63_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 12:
+  Accuracy:     0.3760
+  Parameter ID: ps4_str2_blk1_ls31_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 13:
+  Accuracy:     0.3760
+  Parameter ID: ps4_str4_blk1_ls21_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 14:
+  Accuracy:     0.3725
+  Parameter ID: ps4_str4_blk1_ls31_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 15:
+  Accuracy:     0.3725
+  Parameter ID: ps4_str4_blk1_ls63_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 16:
+  Accuracy:     0.3710
+  Parameter ID: ps4_str2_blk1_ls63_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 17:
+  Accuracy:     0.3690
+  Parameter ID: ps4_str2_blk1_ls63_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 18:
+  Accuracy:     0.3690
+  Parameter ID: ps4_str4_blk1_ls63_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 19:
+  Accuracy:     0.3690
+  Parameter ID: ps8_str2_blk1_ls31_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 20:
+  Accuracy:     0.3690
+  Parameter ID: ps4_str1_blk1_ls31_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 21:
+  Accuracy:     0.3690
+  Parameter ID: ps4_str1_blk1_ls63_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 22:
+  Accuracy:     0.3690
+  Parameter ID: ps4_str4_blk1_ls31_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 23:
+  Accuracy:     0.3690
+  Parameter ID: ps8_str2_blk1_ls63_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 24:
+  Accuracy:     0.3656
+  Parameter ID: ps8_str1_blk1_ls31_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 25:
+  Accuracy:     0.3656
+  Parameter ID: ps8_str4_blk1_ls31_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 26:
+  Accuracy:     0.3656
+  Parameter ID: ps4_str4_blk1_ls21_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 27:
+  Accuracy:     0.3656
+  Parameter ID: ps8_str2_blk1_ls31_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 28:
+  Accuracy:     0.3621
+  Parameter ID: ps4_str1_blk1_ls31_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 29:
+  Accuracy:     0.3621
+  Parameter ID: ps8_str1_blk1_ls21_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 30:
+  Accuracy:     0.3621
+  Parameter ID: ps8_str1_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 31:
+  Accuracy:     0.3621
+  Parameter ID: ps8_str1_blk1_ls63_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 32:
+  Accuracy:     0.3621
+  Parameter ID: ps8_str2_blk1_ls63_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 33:
+  Accuracy:     0.3621
+  Parameter ID: ps8_str4_blk1_ls21_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 34:
+  Accuracy:     0.3621
+  Parameter ID: ps4_str4_blk1_ls31_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 35:
+  Accuracy:     0.3621
+  Parameter ID: ps8_str1_blk1_ls31_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 36:
+  Accuracy:     0.3586
+  Parameter ID: ps1_str1_blk1_ls21_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 37:
+  Accuracy:     0.3586
+  Parameter ID: ps4_str1_blk1_ls63_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 38:
+  Accuracy:     0.3586
+  Parameter ID: ps8_str2_blk1_ls21_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 39:
+  Accuracy:     0.3552
+  Parameter ID: ps4_str4_blk1_ls31_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 40:
+  Accuracy:     0.3552
+  Parameter ID: ps8_str2_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 41:
+  Accuracy:     0.3552
+  Parameter ID: ps4_str4_blk1_ls63_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 42:
+  Accuracy:     0.3517
+  Parameter ID: ps8_str4_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 43:
+  Accuracy:     0.3517
+  Parameter ID: ps8_str2_blk1_ls31_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 44:
+  Accuracy:     0.3517
+  Parameter ID: ps8_str4_blk1_ls21_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 45:
+  Accuracy:     0.3497
+  Parameter ID: ps8_str4_blk1_ls31_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 46:
+  Accuracy:     0.3482
+  Parameter ID: ps4_str1_blk1_ls31_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 47:
+  Accuracy:     0.3482
+  Parameter ID: ps4_str1_blk1_ls63_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 48:
+  Accuracy:     0.3482
+  Parameter ID: ps4_str2_blk1_ls31_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 49:
+  Accuracy:     0.3482
+  Parameter ID: ps8_str1_blk1_ls63_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 50:
+  Accuracy:     0.3482
+  Parameter ID: ps4_str2_blk1_ls63_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 51:
+  Accuracy:     0.3462
+  Parameter ID: ps1_str1_blk1_ls21_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 52:
+  Accuracy:     0.3447
+  Parameter ID: ps4_str2_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 53:
+  Accuracy:     0.3413
+  Parameter ID: ps4_str2_blk1_ls31_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 54:
+  Accuracy:     0.3413
+  Parameter ID: ps8_str2_blk1_ls31_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 55:
+  Accuracy:     0.3413
+  Parameter ID: ps4_str1_blk1_ls21_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 56:
+  Accuracy:     0.3413
+  Parameter ID: ps4_str2_blk1_ls63_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 57:
+  Accuracy:     0.3413
+  Parameter ID: ps8_str1_blk1_ls31_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 58:
+  Accuracy:     0.3393
+  Parameter ID: ps8_str1_blk1_ls21_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 59:
+  Accuracy:     0.3393
+  Parameter ID: ps8_str4_blk1_ls21_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 60:
+  Accuracy:     0.3393
+  Parameter ID: ps8_str4_blk1_ls31_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 61:
+  Accuracy:     0.3378
+  Parameter ID: ps4_str1_blk1_ls21_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 62:
+  Accuracy:     0.3358
+  Parameter ID: ps8_str2_blk1_ls63_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 63:
+  Accuracy:     0.3358
+  Parameter ID: ps8_str1_blk1_ls21_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 64:
+  Accuracy:     0.3358
+  Parameter ID: ps8_str1_blk1_ls63_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 65:
+  Accuracy:     0.3358
+  Parameter ID: ps8_str4_blk1_ls31_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 66:
+  Accuracy:     0.3343
+  Parameter ID: ps4_str2_blk1_ls21_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 67:
+  Accuracy:     0.3343
+  Parameter ID: ps8_str1_blk1_ls31_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 68:
+  Accuracy:     0.3343
+  Parameter ID: ps8_str2_blk1_ls21_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 69:
+  Accuracy:     0.3323
+  Parameter ID: ps4_str1_blk1_ls21_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 70:
+  Accuracy:     0.3323
+  Parameter ID: ps8_str2_blk1_ls63_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 71:
+  Accuracy:     0.3289
+  Parameter ID: ps8_str1_blk1_ls63_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 72:
+  Accuracy:     0.3254
+  Parameter ID: ps8_str4_blk1_ls63_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 73:
+  Accuracy:     0.3254
+  Parameter ID: ps8_str4_blk1_ls63_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 74:
+  Accuracy:     0.3254
+  Parameter ID: ps8_str4_blk1_ls63_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 75:
+  Accuracy:     0.3219
+  Parameter ID: ps8_str4_blk1_ls63_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 76:
+  Accuracy:     0.3219
+  Parameter ID: ps8_str2_blk1_ls21_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 77:
+  Accuracy:     0.2956
+  Parameter ID: ps1_str1_blk1_ls31_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 78:
+  Accuracy:     0.2956
+  Parameter ID: ps1_str1_blk1_ls31_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 79:
+  Accuracy:     0.2922
+  Parameter ID: ps1_str1_blk1_ls21_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 80:
+  Accuracy:     0.2922
+  Parameter ID: ps1_str1_blk1_ls21_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 81:
+  Accuracy:     0.2887
+  Parameter ID: ps1_str1_blk1_ls63_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 82:
+  Accuracy:     0.2887
+  Parameter ID: ps1_str1_blk1_ls63_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 83:
+  Accuracy:     0.2783
+  Parameter ID: ps1_str1_blk1_ls31_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 84:
+  Accuracy:     0.2783
+  Parameter ID: ps1_str1_blk1_ls31_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 85:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls21_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 86:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls21_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 87:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls21_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 88:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 89:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls31_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 90:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls31_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 91:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls31_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 92:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls31_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 93:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls63_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 94:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls63_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 95:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls63_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 96:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls63_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 97:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 98:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 99:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 100:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 101:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 102:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 103:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 104:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 105:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 106:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 107:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 108:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 109:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 110:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 111:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 112:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 113:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 114:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 115:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 116:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 117:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 118:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 119:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 120:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 121:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 122:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 123:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 124:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 125:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 126:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 127:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 128:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 129:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss5_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 130:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 131:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 132:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 133:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls21_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 134:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls21_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 135:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls21_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 136:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls21_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 137:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls31_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 138:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls31_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 139:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls31_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 140:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls31_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 141:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls63_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 142:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls63_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 143:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls63_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 144:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls63_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 145:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls21_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 146:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls21_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 147:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls21_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 148:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls21_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 149:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls31_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 150:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls31_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 151:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls31_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 152:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls31_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 153:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls63_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 154:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls63_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 155:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls63_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 156:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls63_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 157:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls21_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 158:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls21_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 159:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls21_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 160:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls21_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 161:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls31_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 162:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls31_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 163:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls31_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 164:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls31_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 165:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls63_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 166:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls63_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 167:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls63_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 168:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls63_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 169:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls21_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 170:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls21_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 171:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls21_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 172:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls21_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 173:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls31_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 174:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls31_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 175:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls31_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 176:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls31_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 177:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls63_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 178:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls63_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 179:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls63_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 180:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls63_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 181:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls21_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 182:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls21_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 183:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls21_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 184:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls21_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 185:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls31_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 186:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls31_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 187:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls31_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 188:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls31_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 189:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls63_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 190:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls63_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 191:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls63_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 192:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls63_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 193:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls21_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 194:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls21_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 195:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls21_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 196:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls21_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 197:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls31_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 198:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls31_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 199:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls31_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 200:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls31_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 201:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls63_ss5_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 202:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls63_ss5_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 203:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls63_ss7_dim32_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 204:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls63_ss7_dim64_ffn1
+  ffn_ratio:    1
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 205:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls21_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 206:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls21_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 207:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls21_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 208:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls21_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 209:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls31_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 210:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls31_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 211:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls31_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 212:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls31_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 213:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls63_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 214:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls63_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 215:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls63_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 216:
+  Accuracy:     None
+  Parameter ID: ps1_str1_blk1_ls63_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 217:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 218:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 219:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 220:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 221:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 222:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls21_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 223:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 224:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 225:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 226:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 227:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 228:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls31_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 229:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 230:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 231:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 232:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 233:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 234:
+  Accuracy:     None
+  Parameter ID: ps1_str2_blk1_ls63_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 235:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 236:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 237:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 238:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 239:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 240:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls21_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 241:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 242:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 243:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 244:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 245:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 246:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls31_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 247:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 248:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 249:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss5_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 250:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 251:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 252:
+  Accuracy:     None
+  Parameter ID: ps1_str4_blk1_ls63_ss7_dim128_ffn2
+  ffn_ratio:    2
+  patch_size:   1
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
+Rank 253:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls21_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 254:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls21_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 255:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls21_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 256:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls21_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 257:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls31_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 258:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls31_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 259:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls31_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 260:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls31_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 261:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls63_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 262:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls63_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 263:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls63_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 264:
+  Accuracy:     None
+  Parameter ID: ps4_str1_blk1_ls63_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 265:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls21_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 266:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls21_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 267:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls21_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 268:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls21_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 269:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls31_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 270:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls31_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 271:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls31_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 272:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls31_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 273:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls63_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 274:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls63_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 275:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls63_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 276:
+  Accuracy:     None
+  Parameter ID: ps4_str2_blk1_ls63_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 277:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls21_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 278:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls21_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 279:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls21_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 280:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls21_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 281:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls31_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 282:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls31_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 283:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls31_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 284:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls31_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 285:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls63_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 286:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls63_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 287:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls63_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 288:
+  Accuracy:     None
+  Parameter ID: ps4_str4_blk1_ls63_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   4
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 289:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls21_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 290:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls21_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 291:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls21_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 292:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls21_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 293:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls31_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 294:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls31_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 295:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls31_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 296:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls31_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 297:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls63_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 298:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls63_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 299:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls63_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 300:
+  Accuracy:     None
+  Parameter ID: ps8_str1_blk1_ls63_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 301:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls21_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 302:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls21_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 303:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls21_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 304:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls21_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 305:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls31_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 306:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls31_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 307:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls31_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 308:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls31_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 309:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls63_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 310:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls63_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 311:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls63_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 312:
+  Accuracy:     None
+  Parameter ID: ps8_str2_blk1_ls63_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 2
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 313:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls21_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 314:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls21_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 315:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls21_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 316:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls21_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 317:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls31_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 318:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls31_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 319:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls31_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 320:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls31_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [31]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 321:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls63_ss5_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 322:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls63_ss5_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [5]
+  dims:         [64]
+--------------------------------------------------------------------------------
+Rank 323:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls63_ss7_dim32_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [32]
+--------------------------------------------------------------------------------
+Rank 324:
+  Accuracy:     None
+  Parameter ID: ps8_str4_blk1_ls63_ss7_dim64_ffn2
+  ffn_ratio:    2
+  patch_size:   8
+  patch_stride: 4
+  num_blocks:   [1]
+  large_size:   [63]
+  small_size:   [7]
+  dims:         [64]
+--------------------------------------------------------------------------------

@@ -1,0 +1,818 @@
+[
+    {
+        "ffn_ratio": 1,
+        "patch_size": 1,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 1,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 1,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 1,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 1,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 1,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 2,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 2,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 2,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 2,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 2,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 2,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 4,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 4,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 4,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 4,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 4,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 4,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 8,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 8,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 8,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 8,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 8,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 1,
+        "patch_size": 8,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 1,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 1,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 1,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 1,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 1,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 1,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 2,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 2,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 2,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 2,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 2,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 2,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 4,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 4,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 4,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 4,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 4,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 4,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 8,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 8,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 8,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 8,
+        "patch_stride": 2,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 8,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            13
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    },
+    {
+        "ffn_ratio": 2,
+        "patch_size": 8,
+        "patch_stride": 4,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            64
+        ]
+    }
+]

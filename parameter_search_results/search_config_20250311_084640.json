@@ -1,0 +1,19 @@
+[
+    {
+        "ffn_ratio": 1,
+        "patch_size": 4,
+        "patch_stride": 1,
+        "num_blocks": [
+            1
+        ],
+        "large_size": [
+            21
+        ],
+        "small_size": [
+            7
+        ],
+        "dims": [
+            128
+        ]
+    }
+]

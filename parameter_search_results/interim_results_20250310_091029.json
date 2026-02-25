@@ -1,0 +1,13 @@
+[
+    {
+        "param_id": "ps1_str1_blk1_ls21_ss5_dim32_ffn1",
+        "ffn_ratio": 1,
+        "patch_size": 1,
+        "patch_stride": 1,
+        "num_blocks": 1,
+        "large_size": 21,
+        "small_size": 5,
+        "dims": 32,
+        "accuracy": null
+    }
+]

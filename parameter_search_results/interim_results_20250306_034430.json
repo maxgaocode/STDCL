@@ -1,0 +1,35 @@
+[
+    {
+        "param_id": "ps1_str1_blk1_ls13_ss5_dim32_ffn0.5",
+        "ffn_ratio": 0.5,
+        "patch_size": 1,
+        "patch_stride": 1,
+        "num_blocks": 1,
+        "large_size": 13,
+        "small_size": 5,
+        "dims": 32,
+        "accuracy": null
+    },
+    {
+        "param_id": "ps1_str1_blk1_ls13_ss5_dim64_ffn0.5",
+        "ffn_ratio": 0.5,
+        "patch_size": 1,
+        "patch_stride": 1,
+        "num_blocks": 1,
+        "large_size": 13,
+        "small_size": 5,
+        "dims": 64,
+        "accuracy": null
+    },
+    {
+        "param_id": "ps1_str1_blk1_ls13_ss5_dim128_ffn0.5",
+        "ffn_ratio": 0.5,
+        "patch_size": 1,
+        "patch_stride": 1,
+        "num_blocks": 1,
+        "large_size": 13,
+        "small_size": 5,
+        "dims": 128,
+        "accuracy": null
+    }
+]

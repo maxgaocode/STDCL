@@ -1,0 +1,16 @@
+Parameter Testing Results for EthanolConcentration - 20250311_033737
+================================================================================
+
+RESULTS (SORTED BY ACCURACY):
+--------------------------------------------------------------------------------
+Rank 1:
+  Accuracy:     0.3413
+  Parameter ID: ps4_str1_blk1_ls21_ss7_dim128_ffn1
+  ffn_ratio:    1
+  patch_size:   4
+  patch_stride: 1
+  num_blocks:   [1]
+  large_size:   [21]
+  small_size:   [7]
+  dims:         [128]
+--------------------------------------------------------------------------------
