@@ -17,7 +17,7 @@ This implementation is based on Python3. To run the code, you need the following
 
 ## STDCL
 
-python train.py
+python main.py
 
 ##Datasets
 You can get the UEA dataset [here](http://timeseriesclassification.com/dataset.php "访问数据集") for running the experiments on these datasets.
